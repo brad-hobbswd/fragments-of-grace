@@ -309,6 +309,20 @@ font-size:.96rem;
 
 }
 
+/* Compact three-column footer in the site's dark and warm gold palette */
+.site-footer{padding:36px 24px 18px;text-align:left;border-top:1px solid rgba(255,255,255,.08);background:linear-gradient(180deg,rgba(0,0,0,.25),rgba(255,215,140,.035))}
+.footer-layout{max-width:1120px;margin:0 auto 22px;display:grid;grid-template-columns:1.15fr .7fr 1fr;gap:48px}
+.footer-brand h3{margin:0 0 8px;color:#f5ddb0;font:600 1.65rem/1.2 'Cormorant Garamond',Georgia,serif}
+.footer-brand p,.footer-support p{max-width:360px;margin:0;color:#d9cebf;font-size:.94rem;line-height:1.65}
+.site-footer .footer-links,.site-footer .footer-support{display:flex;flex-direction:column;align-items:flex-start}
+.site-footer .footer-links h4,.site-footer .footer-support h4{margin:0 0 10px;color:#e8c684;font:500 .72rem/1.4 Arial,sans-serif;letter-spacing:.15em;text-transform:uppercase}
+.site-footer .footer-links a{margin:0 0 5px;color:#f5efe5;text-decoration:none;font-size:.94rem}
+.site-footer .footer-links a:hover{color:#e8c684}
+.site-footer .donation-buttons{justify-content:flex-start;gap:9px;margin:12px 0 0}
+.site-footer .donate-btn{padding:7px 14px;border:1px solid rgba(226,186,113,.7);border-radius:24px;background:transparent;color:#f5efe5;font-size:.84rem}
+.site-footer .donate-btn:hover{background:#e2ba71;color:#111}
+.site-footer .footer-copy{max-width:1120px;margin:0 auto;padding-top:12px;border-top:1px solid rgba(255,255,255,.09);font-size:.8rem;color:#9c907f}
+@media(max-width:700px){.site-footer{padding:30px 20px 16px}.footer-layout{grid-template-columns:1fr;gap:22px;margin-bottom:18px}.site-footer .footer-links,.site-footer .footer-support{align-items:flex-start}}
 </style>
 </head>
 
@@ -362,86 +376,11 @@ Their breaking became restoration. Their fragments became grace. And the name of
 
 <!-- FOOTER -->
 
-<footer class="site-footer">
-
-<div class="footer-content">
-
-<p class="footer-title">
-Fragments of Grace
-</p>
-
-<p class="footer-text">
-A story of surrender, healing, restoration, and the unshakable authority found in the name of Jesus.
-</p>
-
-<div class="footer-links">
-
-<a href="index.html">Home</a>
-<a href="introduction.html">Introduction</a>
-<a href="chapters.html">Chapters</a>
-<a href="closing.html">Closing Reflection</a>
-
-</div>
-
-<hr class="footer-divider">
-
-<h3 class="support-title">
-Support My Writing
-</h3>
-
-<p class="footer-text">
-Every book, devotional, article, and study shared across these websites is freely available to read. Many hours of prayer, research, writing, editing, and website development go into creating and maintaining these resources.
-</p>
-
-<p class="footer-text">
-Readers who have been encouraged, blessed, or helped through these writings and would like to support future projects may donate using the options below.
-</p>
-
-<div class="donation-buttons">
-
-<a
-href="https://cash.app/$brad1gabe"
-target="_blank"
-rel="noopener noreferrer"
-class="donate-btn">
-
-Cash App
-
-</a>
-
-<a
-href="https://paypal.me/brad1god"
-target="_blank"
-rel="noopener noreferrer"
-class="donate-btn">
-
-PayPal
-
-</a>
-
-</div>
-
-<p class="footer-text">
-Your support helps make future books, devotionals, studies, ministry resources, website projects, and new writing possible.
-</p>
-
-<p class="footer-text">
-Suggestions for future topics, future writing projects, and future ministry resources are always welcome.
-</p>
-
-<p class="footer-text">
-Thank you for visiting, reading, sharing these resources with others, and being part of this journey.
-</p>
-
-<hr class="footer-divider">
-
-<p class="footer-copy">
-© 2026 Bradley Hobbs. All Rights Reserved.
-</p>
-
-</div>
-
-</footer>
+<footer class="site-footer"><div class="footer-layout">
+  <div class="footer-brand"><h3>Fragments of Grace</h3><p>A story of surrender, healing, restoration, and the unshakable authority found in the name of Jesus.</p></div>
+  <nav class="footer-links" aria-label="Explore"><h4>Explore</h4><a href="index.html">Home</a><a href="introduction.html">Introduction</a><a href="chapters.html">Chapters</a><a href="closing.html">Closing Reflection</a></nav>
+  <div class="footer-support"><h4>Support</h4><p>These resources are free to read. Your support helps make future writing possible.</p><div class="donation-buttons"><a href="https://cash.app/$brad1gabe" target="_blank" rel="noopener noreferrer" class="donate-btn">Cash App</a><a href="https://paypal.me/brad1god" target="_blank" rel="noopener noreferrer" class="donate-btn">PayPal</a></div></div>
+</div><p class="footer-copy">© 2026 Bradley Hobbs. All Rights Reserved.</p></footer>
 
 </body>
 </html>
